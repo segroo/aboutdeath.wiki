@@ -1,1 +1,1 @@
-Welcome to the aboutdeath wiki!
+아이들과 죽음에 대해 이야기한 것을 조금씩 써보려고 한다.
